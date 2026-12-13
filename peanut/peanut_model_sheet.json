@@ -1,0 +1,93 @@
+{
+  "card": "VOX_SYSTEMS",
+  "scene": "PEANUT_MODEL_SHEET_V1",
+  "media_stream": "active",
+  "source_layer": "state",
+  "model_id": "PEANUT",
+  "run_id": "PEANUT-MODELSHEET-V1",
+  "lock": {
+    "record_id": "PEANUT-CHAR-0001",
+    "artifact_sha256": null,
+    "artifact_bytes": null,
+    "evidence_sha256": null,
+    "seal_state": "PENDING",
+    "seal_cmd": "node validator/validate.mjs seal rudi.valid/peanut/peanut_model_sheet.json"
+  },
+  "palette_provenance": "operator_described",
+  "palette": {
+    "body": "tan",
+    "sensor": "green",
+    "grips": "#B7B7B7"
+  },
+  "parts": [
+    {
+      "seq": 2,
+      "id": "SENSOR_DOME",
+      "special": true,
+      "symmetry": "AB=BA"
+    },
+    {
+      "seq": 3,
+      "id": "HEAD",
+      "special": false,
+      "symmetry": "AB=BA"
+    },
+    {
+      "seq": 4,
+      "id": "TORSO",
+      "special": false,
+      "symmetry": "AB=BA"
+    },
+    {
+      "seq": 5,
+      "id": "ARM_L",
+      "special": false,
+      "symmetry": "AB!=BA"
+    },
+    {
+      "seq": 6,
+      "id": "ARM_R",
+      "special": false,
+      "symmetry": "AB!=BA"
+    },
+    {
+      "seq": 7,
+      "id": "GRIP_L",
+      "name": "ParcelGrip",
+      "special": true,
+      "symmetry": "AB!=BA"
+    },
+    {
+      "seq": 8,
+      "id": "GRIP_R",
+      "name": "ParcelGrip",
+      "special": true,
+      "symmetry": "AB!=BA"
+    },
+    {
+      "seq": 9,
+      "id": "TREAD_L",
+      "special": false,
+      "symmetry": "AB!=BA"
+    },
+    {
+      "seq": 10,
+      "id": "TREAD_R",
+      "special": false,
+      "symmetry": "AB!=BA"
+    }
+  ],
+  "next_scene": "PEANUT_TURNAROUND_SIDE",
+  "abstentions": [
+    {
+      "field": 11,
+      "kind": "abstention",
+      "reason": "hash_not_yet_sealed"
+    },
+    {
+      "field": 47,
+      "kind": "abstention",
+      "reason": "silhouette_not_rendered"
+    }
+  ]
+}
